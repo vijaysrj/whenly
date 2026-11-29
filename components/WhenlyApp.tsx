@@ -271,7 +271,7 @@ export default function WhenlyApp({ initialEvents, initialPinned }: { initialEve
           <form className="addrow" onSubmit={addMemory} autoComplete="off">
             <label className="sr" htmlFor="addText">Describe what happened</label>
             <div className="speakwrap">
-              <input ref={addInput} className="field main" id="addText" placeholder={addVoice.listening ? "Listening…" : "Rohan had a fever yesterday"} maxLength={400} value={addText} onChange={(e) => setAddText(e.target.value)} />
+              <input ref={addInput} className="field main" id="addText" placeholder={addVoice.listening ? "Listening…" : "My kid had a fever yesterday"} maxLength={400} value={addText} onChange={(e) => setAddText(e.target.value)} />
               {addVoice.supported ? (
                 <button type="button" className="mic" aria-pressed={addVoice.listening} aria-label={addVoice.listening ? "Stop listening" : "Say it instead of typing"} onClick={() => (addVoice.listening ? addVoice.stop() : addVoice.start(addText))}>
                   <MicIcon />
