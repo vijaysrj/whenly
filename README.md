@@ -3,7 +3,7 @@
 Remember when things happened, from a haircut to buying land, and ask about them in plain words:
 "When did my kid last have fever?"
 
-- **Add a memory in one sentence.** "Rohan had a fever yesterday." The date is optional; Claude works it out from the sentence or uses today.
+- **Add a memory in one sentence.** "My kid had a fever yesterday." The date is optional; Claude works it out from the sentence or uses today.
 - **Claude files it.** Each memory gets a kind of event (such as *haircut* or *fever*), a person and a category. Different wordings of the same thing ("hair trimmed", "went to the barber") get the same kind, so they count together.
 - **It's been…** tiles show how long it has been since the things you care about. Pick them yourself or let the app show what you log most.
 - **Ask anything.** Questions are answered from your timeline, with the memories the answer is based on.
